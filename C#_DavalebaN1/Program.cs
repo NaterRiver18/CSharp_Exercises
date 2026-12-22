@@ -1,471 +1,425 @@
-﻿//დავწეროთ ეს რადგან კონსოლმა ქართული ასოები გამოიტანოს კითხვის ნიშნის ნაცვლად.
-Console.OutputEncoding = System.Text.Encoding.UTF8;
-Console.InputEncoding = System.Text.Encoding.UTF8;
+﻿//სავარჯიშო №1 — რიცხვების დაბეჭდვა
+//მარტივი
+//დაწერეთ პროგრამა, რომელიც for ციკლის გამოყენებით დაბეჭდავს რიცხვებს 1-დან 100-მდე.
+//დამატებითი პირობა:
+//· დაბეჭდეთ მხოლოდ ლუწი რიცხვები.
+//· დაბეჭდეთ მხოლოდ კენტი რიცხვები.
+//· დაბეჭდეთ რიცხვები 100-დან 1-მდე
+
+//for (int i = 1; i <= 100; i++)
+//{
+//    Console.WriteLine(i);
+//}
 
 
-//სავარჯიშო №1 — კალკულატორი 
-//მარტივი 
-//შექმენით პროგრამა, რომელიც: 
-//მიიღებს მომხმარებლისგან ორ რიცხვს. 
-//შეკრებს ამ რიცხვებს. 
-//გამოაკლებს ერთმანეთს. 
-//გაამრავლებს ერთმანეთს. 
-//გაყოფს პირველ რიცხვს მეორეზე. 
-//დაბეჭდეთ ყველა შედეგი ეკრანზე. 
-//გამოიყენეთ: +, -, *, /.
-//მაგალითი
-//Enter first number: 10
-//Enter second number: 5
-//Addition: 15
-//Subtraction: 5
-//Multiplication: 50
-//Division: 2
+//for (int i = 1; i <= 100; i++)
+//{
+//    if (i % 2 == 0)
+//    {
+//        Console.WriteLine(i);
+//    }
+//}
 
-////N1
-//Console.OutputEncoding = System.Text.Encoding.UTF8;
-//Console.InputEncoding = System.Text.Encoding.UTF8;
-////დავწეროთ ეს რადგან კონსოლმა ქართული ასოები გამოიტანოს კითხვის ნიშნის ნაცვლად.
+//for (int i = 1; i <= 100; i++)
+//{
+//    if (i % 2 != 0)
+//    {
+//        Console.WriteLine(i);
+//    }
+//}
 
-//Console.WriteLine("შეიყვანე პირველი რიცხვი: ");
-//int a = Convert.ToInt32(Console.ReadLine());
-//Console.WriteLine("შეიყვანე მეორე რიცხვი: ");
-//int b = Convert.ToInt32(Console.ReadLine());
 
-//int jami = a + b;
-//int sxvaoba = a - b;
-//int gamravleba = a * b;
-//int gayofa = a / b;
-
-//Console.WriteLine("ჯამი: " + jami);
-//Console.WriteLine("სხვაობა: " + sxvaoba);
-//Console.WriteLine("გამრავლება: " + gamravleba);
-//Console.WriteLine("გაყოფა: " + gayofa);
-
-//კონსოლი ბოლოს რაღაცეებს რომ წერს შეგვიძლია გავაქროთ სანამ ენთერს არ დაავჭერთ.
-//Console.ReadKey();
+//for (int i = 100; i >= 0; i--)
+//{
+//    Console.WriteLine(i);
+//}
 
 
 
-//სავარჯიშო №2 — ლუწი თუ კენტი? 
-//მარტივი 
-//შექმენით პროგრამა, რომელიც მომხმარებლისგან მიიღებს ერთ მთელ რიცხვს და შეამოწმებს, არის თუ არა ის ლუწი ან კენტი. 
-//თუ რიცხვი ლუწია, დაბეჭდეთ Even. 
-//თუ კენტია, დაბეჭდეთ Odd. 
-//გამოიყენეთ: %, if-else, ==.
-//მაგალითი
-//Enter number: 7
-//Result: Odd
+//for (int i = 100; i >= 0; i--)
+//{
+//    if (i % 2 == 0)
+//    {
+//        Console.WriteLine(i);
+//    }
+//}
 
-////N2
+
+
+//სავარჯიშო №2 — რიცხვების ჯამი
+//მარტივი
+//მომხმარებელს შეაყვანინეთ რიცხვი N.
+//პროგრამამ უნდა გამოთვალოს 1-დან N-მდე არსებული ყველა რიცხვის ჯამი.
+//მაგალითი:
+//Input: 5
+//Output: 15
+//ახსნა: 1 + 2 + 3 + 4 + 5 = 15
+//გამოიყენეთ for ციკლი.
+
 //Console.WriteLine("შეიყვანეთ რიცხვი: ");
-//int n = Convert.ToInt32(Console.ReadLine());
-//if (n % 2 == 0)
+//int num = Convert.ToInt32(Console.ReadLine());
+//int sum = 0;
+//for (int i = 1; i <= num; i++)
 //{
-//    Console.WriteLine("Even");
+//    sum += i;
 //}
-//else
+//Console.WriteLine(sum);
+
+
+//სავარჯიშო №3 — სტუდენტების სია
+//მარტივი
+//შექმენით სტუდენტების მასივი:
+//string[] students =
 //{
-//    Console.WriteLine("Odd");
-//}
-//Console.ReadKey();
+//"Nika",
+//"Giorgi",
+//"Ana",
+//"Mariam",
+//"Luka"
+//};
+//foreach ციკლის გამოყენებით დაბეჭდეთ ყველა სტუდენტის სახელი.
+//დამატებითი პირობა:
+//· დაითვალეთ სტუდენტების რაოდენობა.
+//· თითოეულ სტუდენტს მიანიჭეთ ნომერი.
+//· დაბეჭდეთ მხოლოდ ის სტუდენტები, რომელთა სახელიც 4 სიმბოლოზე მეტია.
 
 
-//სავარჯიშო №3 — სრულწლოვანების შემოწმება 
-//მარტივი 
-//შექმენით პროგრამა, რომელიც მომხმარებელს შეეკითხება ასაკს. 
-//თუ ასაკი 18 ან მეტია, დაბეჭდეთ You are an adult. 
-//სხვა შემთხვევაში დაბეჭდეთ You are a minor. 
-//გამოიყენეთ: if-else, >=.
-//მაგალითი
-//Enter your age: 16
 
-//You are a minor 
 
-////N3
-//Console.Write("შეიყვანეთ ასაკი: ");
-//int age = Convert.ToInt32(Console.ReadLine());
-//if (age >= 18)
+////გავაერთიანე ბარემ ყველა პირობა.
+//string[] students = { "Nika", "Giorgi", "Ana", "Mariam", "Luka" };
+//int counter = 0;
+//foreach (String student in students)
 //{
-//    Console.WriteLine("You are an adult");
+//    if (student.Length > 4)
+//    {
+//        counter += 1;
+//        Console.WriteLine($"Student N{counter}: " + student);
+//    }
 //}
-//else
+
+
+
+
+//სავარჯიშო №4 — პაროლის შემოწმება
+//მარტივი
+//შექმენით პროგრამა, რომელიც მომხმარებელს სთხოვს პაროლის შეყვანას.
+//სწორი პაროლია: admin123.
+//პროგრამამ მომხმარებელს პაროლი უნდა სთხოვოს მანამ, სანამ სწორ პაროლს არ შეიყვანს.
+//გამოიყენეთ while ციკლი.
+//დამატებითი პირობა: წარმატებული ავტორიზაციის შემდეგ გამოიტანეთ შეტყობინება:
+//Welcome to the system!
+
+//String true_password = "admin123";
+//String password = "";
+
+//while (password != true_password)
+//{ 
+//    Console.WriteLine("Please enter your password!");
+//    password = Console.ReadLine();
+//}
+//Console.WriteLine("Welcome to the system!"); 
+
+//სავარჯიშო №5 — რიცხვის გამოცნობა
+//საშუალო
+//შექმენით პროგრამა, რომელშიც წინასწარ განსაზღვრული იქნება საიდუმლო რიცხვი, მაგალითად 25.
+//მომხმარებელმა უნდა გამოიცნოს ეს რიცხვი.
+//პროგრამამ უნდა შეამოწმოს:
+//· თუ შეყვანილი რიცხვი მეტია საიდუმლო რიცხვზე — დაბეჭდოს Too high!.
+//· თუ ნაკლებია — დაბეჭდოს Too low!.
+//· თუ სწორია — დაბეჭდოს Correct!.
+//გამოიყენეთ do while ციკლი.
+
+
+//int secret = 25;
+//int guess;
+//do
 //{
-//    Console.WriteLine("You are a minor");
-//}
-//Console.ReadKey();
+//    Console.WriteLine("Guess the secret number: ");
+//    guess = Convert.ToInt32(Console.ReadLine());
+//    if (guess > secret)
+//    {
+//        Console.WriteLine("Too high!");
+//    }
+//    else if (guess < secret)
+//    {
+//        Console.WriteLine("Too low!");
+//    }
+//    else
+//    {
+//        Console.WriteLine("Correct!");
+//    }
+//} while (guess != secret);
 
 
+//სავარჯიშო №6 — კალკულატორი Exception Handling-ით
+//საშუალო
+//შექმენით მარტივი კალკულატორი.
+//მომხმარებელმა უნდა შეიყვანოს:
+//· პირველი რიცხვი.
+//· მეორე რიცხვი.
+//· მათემატიკური ოპერაცია(+, -, *, /).
+//პროგრამამ უნდა შეასრულოს შესაბამისი მოქმედება.
+//აუცილებელი პირობები:
+//· გამოიყენეთ try-catch.
+//· დაამუშავეთ FormatException.
+//· დაამუშავეთ DivideByZeroException.
+//· არ დაუშვათ არასწორი ოპერაციის შესრულება.
 
 
-//სავარჯიშო №4 — სამი რიცხვიდან უდიდესის პოვნა 
-//საშუალო 
-//მომხმარებელმა უნდა შეიყვანოს სამი რიცხვი. 
-//პროგრამამ უნდა განსაზღვროს, რომელი რიცხვია ყველაზე დიდი და დაბეჭდოს მისი მნიშვნელობა. 
-//გამოიყენეთ: if-else if-else, >.
-//მაგალითი
-//Enter first number: 15
-//Enter second number: 30
-//Enter third number: 20
-
-//Largest number: 30
-
-
-//N4
-
-//Console.Write("შეიყვანეთ პირველი რიცხვი: ");
-//int a = Convert.ToInt32(Console.ReadLine());
-//Console.Write("შეიყვანეთ მეორე რიცხვი: ");
-//int b = Convert.ToInt32(Console.ReadLine());
-//Console.Write("შეიყვანეთ მესამე რიცხვი: ");
-//int c = Convert.ToInt32(Console.ReadLine());
-//if (a > b && a > c)
+//try
 //{
-//    Console.WriteLine("ყველაზე დიდია a რომელიც უდრის: " + a);
+//    Console.Write("შეიყვანეთ პირველი რიცხვი: ");
+//    double num1 = Convert.ToDouble(Console.ReadLine());
+
+//    Console.Write("შეიყვანეთ მეორე რიცხვი: ");
+//    double num2 = Convert.ToDouble(Console.ReadLine());
+
+//    Console.Write("შეიყვანეთ ოპერაცია (+, -, *, /): ");
+//    string operation = Console.ReadLine();
+
+//    switch (operation)
+//    {
+//        case "+":
+//            Console.WriteLine("შედეგი: " + (num1 + num2));
+//            break;
+//        case "-":
+//            Console.WriteLine("შედეგი: " + (num1 - num2));
+//            break;
+//        case "*":
+//            Console.WriteLine("შედეგი: " + (num1 * num2));
+//            break;
+//        case "/":
+//            if (num2 == 0)
+//            {
+//                throw new DivideByZeroException();
+//            }
+//            Console.WriteLine("შედეგი: " + (num1 / num2));
+//            break;
+//        default:
+//            Console.WriteLine("არასწორი ოპერაცია!");
+//            break;
+//    }
 //}
-//else if (b > a && b > c)
+//catch (FormatException)
 //{
-//    Console.WriteLine("ყველაზე დიდია b რომელიც უდრის: " + b);
+//    Console.WriteLine("შეიყვანეთ სწორი რიცხვი!");
 //}
-//else if (c > a && c > b)
+//catch (DivideByZeroException)
 //{
-//    Console.WriteLine("ყველაზე დიდია c რომელიც უდრის: " + c);
+//    Console.WriteLine("ნულზე გაყოფა შეუძლებელია!");
 //}
-//else
+
+
+
+
+//სავარჯიშო №7 — მასივის ელემენტების დამუშავება
+//საშუალო
+//მოცემულია მასივი:
+//int[] numbers = { 10, 25, 30, 45, 50, 65, 70 };
+//დაწერეთ პროგრამა foreach ციკლის გამოყენებით, რომელიც:
+//· გამოთვლის ყველა რიცხვის ჯამს.
+//· იპოვის ყველაზე დიდ რიცხვს.
+//· იპოვის ყველაზე პატარა რიცხვს.
+//· დაითვლის ლუწი რიცხვების რაოდენობას.
+
+
+//int[] numbers = { 10, 25, 30, 45, 50, 65, 70 };
+
+//int sum = 0;
+//int max = numbers[0];
+//int min = numbers[0];
+//int evenCount = 0;
+
+//foreach (int number in numbers)
 //{
-//    Console.WriteLine("ყველაზე დიდი რიცხვი არ არსებობს, რადგან ზოგი ერთმანეთს უდრის.");
+//    sum += number;
+//    if (number > max)
+//    {
+//        max = number;
+//    }
+//    if (number < min)
+//    {
+//        min = number;
+//    }
+//    if (number % 2 == 0)
+//    {
+//        evenCount++;
+//    }
 //}
-//Console.ReadKey();
+//Console.WriteLine("ჯამი: " + sum);
+//Console.WriteLine("უდიდესი რიცხვი: " + max);
+//Console.WriteLine("უმცირესი რიცხვი: " + min);
+//Console.WriteLine("ლუწი რიცხვების რაოდენობა: " + evenCount);
+
+
+//სავარჯიშო №8 — ვარსკვლავების სამკუთხედი
+//საშუალო
+//გამოიყენეთ Nested Loops და დაბეჭდეთ შემდეგი ფიგურა:
+//*
+//**
+//***
+//****
+//*****
+//******
+//დამატებითი პირობა: მომხმარებელმა თავად უნდა განსაზღვროს, რამდენი სტრიქონი უნდა ჰქონდეს სამკუთხედს.
 
 
 
-//სავარჯიშო №5 — სტუდენტის შეფასება 
-//საშუალო 
-//შექმენით პროგრამა, რომელიც მიიღებს სტუდენტის ქულას 0-დან 100-მდე. 
-//განსაზღვრეთ შეფასება შემდეგი წესებით: 
-//ქულა
-//შეფასება
-//90 - 100 
-//A 
-//80-89 
-//B 
-//70-79 
-//C 
-//50-69 
-//D 
-//0-49 
-//F 
-//თუ მომხმარებელმა შეიყვანა 0-ზე ნაკლები ან 100-ზე მეტი რიცხვი, დაბეჭდეთ Invalid score. 
-//გამოიყენეთ: if-else if-else, შედარების ოპერატორები. 
+//Console.Write("შეიყვანეთ სტრიქონების რაოდენობა: ");
+//int rows = Convert.ToInt32(Console.ReadLine());
 
-
-////N5
-//Console.Write("შეიყვანეთ სტუდენტის ქულა 0-დან 100-მდე: ");
-//int score = Convert.ToInt32(Console.ReadLine());
-//if (score <= 100 && score >= 90)
+//for (int i = 1; i <= rows; i++)
 //{
-//    Console.WriteLine("A");
+//    for (int j = 1; j <= i; j++)
+//    {
+//        Console.Write("*");
+//    }
+//    Console.WriteLine();
 //}
-//else if (score <= 89 && score >= 80)
+
+
+
+
+//სავარჯიშო №9 — გამრავლების ტაბულა
+//საშუალო
+//Nested Loops-ის გამოყენებით შექმენით გამრავლების ტაბულა 1-დან 10-მდე.
+//შედეგი უნდა იყოს ცხრილის ფორმატში.
+//დამატებითი პირობა: მომხმარებელს უნდა შეეძლოს განსაზღვროს ტაბულის მაქსიმალური რიცხვი.
+
+
+//Console.Write("შეიყვანეთ ტაბულის მაქსიმალური რიცხვი: ");
+//int max = Convert.ToInt32(Console.ReadLine());
+
+//for (int i = 1; i <= max; i++)
 //{
-//    Console.WriteLine("B");
+//    for (int j = 1; j <= max; j++)
+//    {
+//        Console.Write((i * j) + "\t");
+//    }
+
+//    Console.WriteLine();
 //}
-//else if (score <= 79 && score >== 70)
-//{
-//    Console.WriteLine("C");
-//}
-//else if (score <= 69 && score >= 50)
-//{
-//    Console.WriteLine("D");
-//}
-//else if (score <= 49 && score >= 0)
-//{
-//    Console.WriteLine("F");
-//}
-//else
-//{
-//    Console.WriteLine("Invalid score");
-//}
-//Console.ReadKey();
-
-
-//სავარჯიშო №6 — ფასდაკლების სისტემა 
-//საშუალო 
-//წარმოიდგინეთ, რომ გაქვთ ონლაინ მაღაზია. 
-//მომხმარებელმა უნდა შეიყვანოს: 
-//პროდუქტის ფასი. 
-//არის თუ არა VIP მომხმარებელი (true ან false). 
-//ფასდაკლების წესები: 
-//თუ მომხმარებელი VIP - ია, მიიღოს 20 % -იანი ფასდაკლება. 
-//თუ VIP არ არის, მაგრამ პროდუქტის ფასი 100 ლარზე მეტია, მიიღოს 10 % -იანი ფასდაკლება. 
-//სხვა შემთხვევაში ფასდაკლება არ ეკუთვნის.
-//დაბეჭდეთ საბოლოო გადასახდელი თანხა. 
-//გამოიყენეთ: if-else if-else, && ან შესაბამისი ლოგიკა, არითმეტიკული ოპერატორები. 
-//მაგალითი 
-//Product price: 200
-//Is VIP: false
-
-//Discount: 10 %
-//Final price: 180 GEL
-
-
-//N6
-
-//Console.WriteLine("შეიყვანეთ პროდუქტის ფასი: ");
-//int price = Convert.ToInt32(Console.ReadLine());
-//bool VIP = false;
-//Console.WriteLine("არის მომხმარებელი VIP? " + VIP);
-//if (VIP == true)
-//{
-//    price = price - ((price * 20) / 100);
-//}
-//else if (VIP == false && price > 100)
-//{
-//    price = price - ((price * 10) / 100);
-//}
-//else
-//{
-//    Console.WriteLine("ფასდაკლება არ ეკუთვნის.");
-//}
-//Console.WriteLine("საბოლოო გადასახდელი თანხა: " + price + " GEL");
-//Console.ReadKey();
-
-
-//სავარჯიშო №7 — მარტივი ავტორიზაციის სისტემა 
-//საშუალო 
-//შექმენით მარტივი ავტორიზაციის პროგრამა. 
-//წინასწარ განსაზღვრეთ: 
-//Username: admin
-//Password: 12345
-//მომხმარებელმა უნდა შეიყვანოს სახელი და პაროლი. 
-//თუ ორივე სწორია, დაბეჭდეთ Login successful. 
-//თუ რომელიმე არასწორია, დაბეჭდეთ Invalid username or password. 
-//გამოიყენეთ: if-else, &&, ==.
-//მაგალითი
-//Username: admin
-//Password: 12345
-
-//Login successful
 
 
 
-////N7
-
-//string Username = "admin";
-//string Password = "12345";
-
-//Console.WriteLine("შეიყვანეთ სახელი: ");
-//string username = Console.ReadLine();
-//Console.WriteLine("შეიყვანეთ პაროლი: ");
-//string password = Console.ReadLine();
-
-//if (username == Username && password == Password)
-//{
-//    Console.WriteLine("Login successful");
-//}
-//else
-//{
-//    Console.WriteLine("Invalid username or password");
-//}
-//Console.ReadKey();
-
-
-//სავარჯიშო №8 — კვირის დღეები 
-//საშუალო 
-//შექმენით პროგრამა, რომელიც მომხმარებლისგან მიიღებს რიცხვს 1-დან 7-მდე. 
-//პროგრამამ switch კონსტრუქციის გამოყენებით უნდა დაბეჭდოს შესაბამისი კვირის დღე. 
-//რიცხვი 
-//დღე 
-//1 
-//Monday 
-//2 
-//Tuesday 
-//3 
-//Wednesday 
-//4 
-//Thursday 
-//5 
-//Friday 
-//6 
-//Saturday 
-//7 
-//Sunday 
-//სხვა ნებისმიერი რიცხვის შემთხვევაში დაბეჭდეთ Invalid day. 
-//გამოიყენეთ: switch, case, break, default. 
-
-
-//N8
-
-
-//Console.WriteLine("შეიყვანეთ რიცხვი 1-დან 7-მდე: ");
-//int day = Convert.ToInt32(Console.ReadLine());
-//switch (day)
-//{
-//    case 1:
-//        Console.WriteLine("Monday");
-//        break;
-//    case 2:
-//        Console.WriteLine("Tuesday");
-//        break;
-//    case 3:
-//        Console.WriteLine("Wednesday");
-//        break;
-//    case 4:
-//        Console.WriteLine("Thursday");
-//        break;
-//    case 5:
-//        Console.WriteLine("Friday");
-//        break;
-
-//    case 6:
-//        Console.WriteLine("Saturday");
-//        break;
-//    case 7:
-//        Console.WriteLine("Sunday");
-//        break;
-//    default:
-//        Console.WriteLine("Invalid day");
-//        break;
-//}
-//Console.ReadKey();
-
-
-
-//სავარჯიშო №9 — მარტივი საბანკო სისტემა 
-//რთული 
-//წარმოიდგინეთ, რომ ქმნით მარტივ საბანკო პროგრამას. 
-//მომხმარებლის ანგარიშზე თავდაპირველად არის 1000 ლარი. 
-//პროგრამამ მომხმარებელს უნდა შესთავაზოს სამი მოქმედება: 
-//ბალანსის ნახვა. 
-//თანხის შეტანა. 
-//თანხის გამოტანა. 
+//სავარჯიშო №10 — სტუდენტების შეფასების სისტემა
+//რთული
+//შექმენით პატარა კონსოლური პროგრამა სტუდენტების შეფასებების სამართავად.
+//პროგრამამ მომხმარებელს უნდა შესთავაზოს მენიუ:
+//1.სტუდენტის დამატება
+//2. სტუდენტების სიის ნახვა
+//3. შეფასებების ნახვა
+//4. საშუალო ქულის გამოთვლა
+//5. გამოსვლა
 //მოთხოვნები:
-//ბალანსის ნახვისას დაბეჭდეთ არსებული თანხა. 
-//თანხის შეტანისას გაზარდეთ ბალანსი. 
-//თანხის გამოტანისას შეამოწმეთ, აქვს თუ არა მომხმარებელს საკმარისი თანხა. 
-//თუ თანხა არასაკმარისია, დაბეჭდეთ Insufficient balance. 
-//თუ მომხმარებელი შეიყვანს არასწორ მოქმედებას, დაბეჭდეთ Invalid operation. 
-//გამოიყენეთ: switch, if-else, +=, -=, >=.
-//მაგალითი
-//1.Check balance
-//2. Deposit 
-//3. Withdraw 
-//Choose operation: 2
-//Enter amount: 500
-
-//New balance: 1500 GEL
+//1.გამოიყენეთ do while, რათა მენიუ მუდმივად გამოჩნდეს, სანამ მომხმარებელი გამოსვლას არ აირჩევს.
+//2. გამოიყენეთ List, სადაც შეინახავთ სტუდენტების სახელებს.
+//3. გამოიყენეთ List, სადაც შეინახავთ სტუდენტების ქულებს.
+//4. სტუდენტის დამატებისას მომხმარებელს შეაყვანინეთ სახელი და ქულა (0-დან 100-მდე).
+//5. გამოიყენეთ foreach სტუდენტების სიის გამოსატანად.
+//6. გამოიყენეთ for საშუალო ქულის გამოსათვლელად.
+//7. გამოიყენეთ try-catch არასწორი მონაცემების დასამუშავებლად.
+//8. არ დაუშვათ ქულის შეყვანა 0-ზე ნაკლები ან 100-ზე მეტი.
+//9. თუ სტუდენტი ჯერ არ არის დამატებული, შესაბამისი შეტყობინება გამოიტანეთ.
+//საბოლოო შედეგი: სტუდენტს უნდა ჰქონდეს პატარა, ფუნქციონალური კონსოლური აპლიკაცია.
 
 
-//N9
 
-//int balance = 1000;
 
-//Console.WriteLine("1. Check balance");
-//Console.WriteLine("2. Deposit");
-//Console.WriteLine("3. Withdraw");
-//Console.WriteLine("\nChoose operation:");
+//List<string> students = new List<string>();
+//List<int> grades = new List<int>();
 
-//int operation = Convert.ToInt32(Console.ReadLine());
-//switch (operation)
+//int choice;
+
+//do
 //{
-//    case 1:
-//        Console.WriteLine("Current balance: " + balance + " GEL");
-//        break;
-//    case 2:
-//        Console.WriteLine("Enter amount:");
-//        int deposit = Convert.ToInt32(Console.ReadLine());
-//        balance += deposit;
-//        Console.WriteLine("New balance: " + balance + " GEL");
-//        break;
-//    case 3:
-//        Console.WriteLine("Enter amount:");
-//        int withdraw = Convert.ToInt32(Console.ReadLine());
-//        if (balance >= withdraw)
+//    Console.WriteLine("\n--- სტუდენტების შეფასების სისტემა ---");
+//    Console.WriteLine("1. სტუდენტის დამატება");
+//    Console.WriteLine("2. სტუდენტების სიის ნახვა");
+//    Console.WriteLine("3. შეფასებების ნახვა");
+//    Console.WriteLine("4. საშუალო ქულის გამოთვლა");
+//    Console.WriteLine("5. გამოსვლა");
+
+//    Console.Write("აირჩიეთ მოქმედება: ");
+
+//    try
+//    {
+//        choice = Convert.ToInt32(Console.ReadLine());
+//        switch (choice)
 //        {
-//            balance -= withdraw;
-//            Console.WriteLine("New balance: " + balance + " GEL");
+//            case 1:
+//                Console.Write("შეიყვანეთ სტუდენტის სახელი: ");
+//                string name = Console.ReadLine();
+//                Console.Write("შეიყვანეთ სტუდენტის ქულა: ");
+//                int grade = Convert.ToInt32(Console.ReadLine());
+//                if (grade < 0 || grade > 100)
+//                {
+//                    Console.WriteLine("ქულა უნდა იყოს 0-დან 100-მდე!");
+//                }
+//                else
+//                {
+//                    students.Add(name);
+//                    grades.Add(grade);
+
+//                    Console.WriteLine("სტუდენტი წარმატებით დაემატა!");
+//                }
+//                break;
+//            case 2:
+//                if (students.Count == 0)
+//                {
+//                    Console.WriteLine("სტუდენტები ჯერ არ დამატებულა!");
+//                }
+//                else
+//                {
+//                    Console.WriteLine("\nსტუდენტების სია:");
+//                    foreach (string student in students)
+//                    {
+//                        Console.WriteLine(student);
+//                    }
+//                }
+//                break;
+//            case 3:
+//                if (students.Count == 0)
+//                {
+//                    Console.WriteLine("სტუდენტები ჯერ არ დამატებულა!");
+//                }
+//                else
+//                {
+//                    Console.WriteLine("\nსტუდენტების შეფასებები:");
+//                    for (int i = 0; i < students.Count; i++)
+//                    {
+//                        Console.WriteLine(students[i] + " - " + grades[i]);
+//                    }
+//                }
+//                break;
+//            case 4:
+//                if (grades.Count == 0)
+//                {
+//                    Console.WriteLine("შეფასებები ჯერ არ დამატებულა!");
+//                }
+//                else
+//                {
+//                    int sum = 0;
+//                    for (int i = 0; i < grades.Count; i++)
+//                    {
+//                        sum += grades[i];
+//                    }
+//                    double average = (double)sum / grades.Count;
+//                    Console.WriteLine("საშუალო ქულა: " + average);
+//                }
+//                break;
+//            case 5:
+//                Console.WriteLine("პროგრამიდან გამოსვლა...");
+//                break;
+//            default:
+//                Console.WriteLine("არასწორი არჩევანი!");
+//                break;
 //        }
-//        else
-//        {
-//            Console.WriteLine("Insufficient balance");
-//        }
-//        break;
-
-//    default:
-//        Console.WriteLine("Invalid operation");
-//        break;
-//}
-//Console.ReadKey();
-
-
-
-//სავარჯიშო №10 — კინოთეატრის ბილეთების სისტემა 
-//რთული 
-//შექმენით კინოთეატრის ბილეთების ფასის გამოთვლის პროგრამა. 
-//მომხმარებელმა უნდა შეიყვანოს: 
-//ასაკი.
-//არის თუ არა სტუდენტი (true ან false). 
-//ფილმის საწყისი ფასი — 20 ლარი. 
-//ფასდაკლების წესები: 
-//0 - დან 6 წლამდე — ბილეთი უფასოა. 
-//7-დან 17 წლამდე — 50%-იანი ფასდაკლება. 
-//18 წლის ან მეტი ასაკის სტუდენტი — 20%-იანი ფასდაკლება. 
-//დანარჩენ შემთხვევებში — სრული ფასი. 
-//დამატებითი მოთხოვნები: 
-//ასაკი არ უნდა იყოს უარყოფითი. 
-//არასწორი ასაკის შემთხვევაში დაბეჭდეთ Invalid age. 
-//საბოლოოდ დაბეჭდეთ გადასახდელი თანხა. 
-//გამოიყენეთ: if-else if-else, &&, შედარების ოპერატორები, არითმეტიკული ოპერატორები. 
-//მაგალითი 
-//Enter age: 20
-//Are you a student? true 
-
-//Ticket price: 20 GEL
-//Discount: 20 %
-//Final price: 16 GEL
-
-
-//N10
-
-
-//int ticketPrice = 20;
-//int discount = 0;
-//int finalPrice = ticketPrice;
-//Console.WriteLine("Enter age:");
-//int age = Convert.ToInt32(Console.ReadLine());
-//Console.WriteLine("Are you a student? (true/false)");
-//bool isStudent = Convert.ToBoolean(Console.ReadLine());
-//if (age < 0)
-//{
-//    Console.WriteLine("Invalid age");
-//}
-//else if (age >= 0 && age <= 6)
-//{
-//    discount = 100;
-//    finalPrice = 0;
-//}
-//else if (age >= 7 && age <= 17)
-//{
-//    discount = 50;
-//    finalPrice = ticketPrice - ((ticketPrice * discount) / 100);
-//}
-//else if (age >= 18 && isStudent == true)
-//{
-//    discount = 20;
-//    finalPrice = ticketPrice - ((ticketPrice * discount) / 100);
-//}
-//else
-//{
-//    discount = 0;
-//    finalPrice = ticketPrice;
-//}
-//if (age >= 0)
-//{
-//    Console.WriteLine("Ticket price: " + ticketPrice + " GEL");
-//    Console.WriteLine("Discount: " + discount + "%");
-//    Console.WriteLine("Final price: " + finalPrice + " GEL");
-//}
-//Console.ReadKey();
-
-
-
-
+//    }
+//    catch (FormatException)
+//    {
+//        Console.WriteLine("გთხოვთ, შეიყვანოთ სწორი მონაცემი!");
+//        choice = 0;
+//    }
+//} while (choice != 5);
